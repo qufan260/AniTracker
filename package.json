@@ -1,0 +1,19 @@
+{
+  "name": "anitracker",
+  "version": "1.0.0",
+  "description": "An Electron-based Anime Tracker",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "electron",
+    "anime"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^39.1.1"
+  }
+}
